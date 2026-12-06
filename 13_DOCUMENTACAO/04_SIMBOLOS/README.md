@@ -39,3 +39,7 @@ Esta pasta contém os seguintes elementos:
 EM NOME DO PAI (UNO · 432Hz), DO FILHO (DUAL · 528Hz)
 E DO ESPÍRITO SANTO (TRINITY · 639Hz). AMÉM.
 ```
+
+## Adendos de navegação
+
+- [KOBΦ-NODE · Análise geométrica da fundação](./1_KOB%CE%A6-NODE_RECEBIDO_ANALISE_GEOMETRICA_DA_FUNDACAO.md)
